@@ -18,18 +18,6 @@
 
 - Roberts D. R. et al. **Cross-validation strategies for data with temporal, spatial, hierarchical, or phylogenetic structure.** Ecography, 40, 913–929, 2017. Авторы объясняют, когда близкие места или даты в обучающей и тестовой выборках завышают оценку точности. Это обоснование для проверки в отложенном районе и во времени. Конкретное правило отбора прошлых походов мы задаём в эксперименте. [Текст статьи](https://www.biom.uni-freiburg.de/mitarbeiter/dormann/roberts-et-al-2017-ecography.pdf/at_download/file). [DOI 10.1111/ecog.02881](https://doi.org/10.1111/ecog.02881).
 
-## Дополнительная литература
-
-- Campbell M. J., Dennison P. E., Butler B. W., Page W. G. **Using crowdsourced fitness tracker data to model the relationship between slope and travel rates.** Applied Geography, 106, 93–107, 2019. По данным фитнес-трекеров авторы оценивают, как скорость меняется с уклоном на подъёме и спуске. Исходная выборка включает также бег. Работа полезна для обсуждения формы зависимости скорости от уклона. [Текст статьи](https://www.fs.usda.gov/rm/pubs_journals/2019/rmrs_2019_campbell_m001.pdf). [DOI 10.1016/j.apgeog.2019.03.008](https://doi.org/10.1016/j.apgeog.2019.03.008).
-
-- Campbell M. J., Dennison P. E., Thompson M. P. **Predicting the variability in pedestrian travel rates and times using crowdsourced GPS data.** Computers, Environment and Urban Systems, 97, 101866, 2022. На треках AllTrails авторы моделируют разброс темпов ходьбы при одном уклоне с помощью процентилей. Это ориентир для обсуждения различий между туристами. Поправка по прошлым походам конкретного аккаунта отвечает на отдельный вопрос. [Текст статьи](https://www.fs.usda.gov/rm/pubs_journals/2022/rmrs_2022_campbell_m001.pdf). [DOI 10.1016/j.compenvurbsys.2022.101866](https://doi.org/10.1016/j.compenvurbsys.2022.101866).
-
-- Goodchild M. F. **Beyond Tobler’s Hiking Function.** Geographical Analysis, 52(4), 558–569, 2020. Разбор предпосылок функции Тоблера, её проверки и настройки для разных путешественников. Полезен для обсуждения ограничений базовой модели. [DOI 10.1111/gean.12253](https://doi.org/10.1111/gean.12253).
-
-- Huang H., Tsou J. Y., Zheng H., Ma R., Shi H., Zhang B. **Modeling hiking speed via interpretable machine learning: Uncovering nonlinear impacts of multidimensional environmental factors.** Applied Geography, 192, 104052, 2026. По аннотации авторов, работа исследует связь скорости с рельефом, типом тропы и погодой в Гонконге. Полезна при расширении набора признаков маршрута. [Карточка и аннотация университета](https://scholars.cityu.edu.hk/en/publications/modeling-hiking-speed-via-interpretable-machine-learning-uncoveri/). [DOI 10.1016/j.apgeog.2026.104052](https://doi.org/10.1016/j.apgeog.2026.104052).
-
-- Dalland K., Chowdhury S., Dantu K., Esfahani E. T. **Adaptive Hiking-Time Prediction Through State-Dependent Energy Regulation.** IEEE Transactions on Biomedical Engineering, Early Access, 2026. По аннотации авторов, модель описывает изменение темпа по мере накопления нагрузки в пределах одного похода и обходится без индивидуальной калибровки. Полезна для обсуждения утомления на длинных маршрутах. [Карточка и аннотация университета](https://researchconnect.buffalo.edu/en/publications/adaptive-hiking-time-prediction-through-state-dependent-energy-re/). [DOI 10.1109/TBME.2026.3720250](https://doi.org/10.1109/TBME.2026.3720250).
-
 ## Данные и код
 
 - GPS recorded hikes from hikr.org — исходный архив походов, использованный для проверки связи записей с аккаунтами. [Kaggle](https://www.kaggle.com/datasets/roccoli/gpx-hike-tracks)
